@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: popins;
+        }
+        
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'popins', sans-serif;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 70px;
+            background-color: rgb(22, 22, 69);
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+        }
+        
+        nav ul li a:hover {
+            text-decoration: none;
+            color: rgb(168, 168, 215);
+            font-size: 1.03rem;
+        }
+        
+        .left {
+            font-size: 1.5rem;
+        }
+        
+        .firstsection {
+            display: flex;
+            justify-content: space-around;
+            margin-top: auto;
+        }
+        
+        .firstsection>div {
+            width: 36%;
+        }
+        
+        .leftsection {
+            /* background-color: red; */
+            padding-top: 80px;
+            margin: 30px;
+            height: 200px;
+            font-size: 2rem;
+        }
+        /* .rightsection {
+            background-color: red;
+        } */
+        
+        .rightsection img {
+            width: 60%;
+            margin: 30px;
+            padding-top: 30px;
+        }
+        
+        .purple {
+            color: #a866e5;
+        }
+        
+        #element {
+            color: rgb(140, 140, 196);
+        }
+        
+        .secondsection {
+            margin: auto;
+            max-width: 80vw;
+            padding-bottom: 900px;
+            height: 80vh;
+        }
+        
+        main hr {
+            border: 0;
+            background: #9c97f1;
+            height: 1.2px;
+            margin: 40px 84px;
+        }
+        
+        .secondsection h1 {
+            font-size: 1.9rem;
+        }
+        
+        .text-gray {
+            color: gray;
+        }
+        
+        .secondsection box {
+            background: white;
+            width: 88vw;
+            height: 2px;
+            margin: 55px 0;
+        }
+    </style>
+</head>
+
+
+<body>
+    <header>
+        <nav>
+            <div class="left"> fahim's portfolio </div>
+            <div class="right">
+                <ul>
+                    <li><a href="#">Home</li>       </a>
+                        <li><a href="#">About</li></a>
+                            <li><a href="#">service</li></a>
+                                <li><a href="#">project</li></a>
+                                    <li><a href="#">contact me</li></a>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">Hi,My name is <span class="purple">fahim khan</span>
+                <div> and i am a passionate</div>
+                <!-- <div>web developer</div> -->
+
+                <!-- <div>and I am a web developer</div> -->
+                <span id="element"></span>
+            </div>
+            <div class="rightsection"><img src="dep.png" alt=""></div>
+        </section>
+        <hr>
+        <section class="second section">
+            <span class="text-gray">Whatr i have done so far</span>
+            <h1>past expirence</h1>
+            <div class="box"></div>
+        </section>
+
+    </main>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web developer', 'Graphic designer', 'and video editor.'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
